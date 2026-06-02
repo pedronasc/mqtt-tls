@@ -1,0 +1,8 @@
+data/
+log/
+certs/
+config/password
+
+*.log
+*.db
+.env
